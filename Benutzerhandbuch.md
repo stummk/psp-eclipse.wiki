@@ -12,7 +12,7 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 9. [Daten exportieren](#daten-exportieren) 
 
 ### Projekt zum Aufzeichnen von PSP-Daten nutzen
-* Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in <a href="fig1">Abbildung 1.1</a> gezeigt wird.
+* Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in <a href="#fig1">Abbildung 1.1</a> gezeigt wird.
 
 <figure id="fig1">
 <img src="https://github.com/stummk/psp-eclipse/blob/master/doc/img/pspCsv.PNG" />
