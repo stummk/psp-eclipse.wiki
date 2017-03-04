@@ -81,10 +81,10 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 ### Diagramme
 * Man kann sich verschiedene Diagramme zu dem Verlauf eines Projektes anzeigen lassen. Dies kann über das dazugehörige Menü in der Toolbar eines PSP-Editors machen. Die Abbildung 1.11 zeigt das Menü.
 
-![Abbildung 1.11: Menü zum Anzeigen der Diagramme.](../doc/img/Diagramme.PNG)
+<img align="center" src ="https://github.com/stummk/psp-eclipse/blob/master/doc/img/Diagramme.PNG" />
 
 ### Daten exportieren
 * Die aufgezeichneten Daten zu einem Projekt werden zur Laufzeit in einer Datenbank zwischengespeichert.
 * Um die Daten in die psp.csv Datei, gezeigt in Abbildung 1.1, zu exportieren, muss man diese manuell exportieren. Dies kann man über die Toolbar eines PSP-Editors tun. Die Abbildung 1.12 zeigt den dafür vorgesehenen Button.
 
-![Abbildung 1.12: Button zum Exportieren der Daten.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/exportData.PNG)
+<div style="text-align:center"><img src ="https://github.com/stummk/psp-eclipse/blob/master/doc/img/exportData.PNG" /></div>
