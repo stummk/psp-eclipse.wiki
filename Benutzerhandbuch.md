@@ -13,7 +13,7 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 
 ### Projekt zum Aufzeichnen von PSP-Daten nutzen
 * Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in Abbildung 1.1 gezeigt wird.
-* Einem Projekt kann eine psp.csv Datei über den Menüpunkt _New_! PSP oder über den Kontextmenüpunkt _Configure_ eines Projektes hinzugefügt werden.
+* Einem Projekt kann eine psp.csv Datei über den Menüpunkt _New_ -> _PSP_ oder über den Kontextmenüpunkt _Configure_ eines Projektes hinzugefügt werden.
 * Beim Hinzufügen einer Datei kann man neben dem Projekt, zu dem die psp.csv Datei hinzugefügt wird, noch andere Projekte auswählen. Deren Werte fließen in die Berechnung der To-Date Werte ein. Die Abbildung 1.2 zeigt das Dialogfenster zum Hinzufügen einer psp.csv Datei zu einem Projekt.
 
 ### Editor
@@ -45,7 +45,7 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 * Defekte können zu einem Projekt, zu einem Paket bzw. Ordner in einem Projekt oder zu einer Datei z.B. einer Klasse in einem Java-Projekt hinzugefügt werden. Dazu kann man eine Ressource, zu der man ein Defekt hinzufügen will, in dem Package-Explorer auswählen und über den Kontextmenüpunkt PSP hinzufügen, wie in Abbildung 1.8 gezeigt.
 * Die Anzahl der Defekte zu einer Ressource können in der Resource Summary angezeigt werden. Die Defekte kann man in der Defect Record Log in dem PSP-Editor anzeigen. Dabei werden nur die Defekte zu einer ausgewählten Ressource angezeigt.
 * Abbildung 1.9 zeigt das Dialogfenster zum Hinzufügen eines Defektes. Es kann hier ein Defekttyp, eine Phase wann der Defekt hinzugefügt wurde auswählen. Wurde der Defekt bereits entfernt kann eine Phase,wann der Defekt entfernt wurde auswählen.Wählt man hier keine Phase aus gilt der Defekt als noch nicht entfernt.
-* Zu einem Defekt, wie Abbildung 1.9 zeigt, kann man entweder manuell eine Zeit angeben, die man zum Entfernen des Defektes gebraucht hat (Checkbox Fix Manual). Wird keine Zeit angegeben, wird eine Task für den Defekt angelegt, mit der man die Zeit beim Entfernen des Defektes automatisch messen kann.
+* Zu einem Defekt, wie Abbildung 1.9 zeigt, kann man manuell eine Zeit angeben, die man zum Entfernen des Defektes gebraucht hat (Checkbox Fix Manual). Wird keine Zeit angegeben, wird eine Task für den Defekt angelegt, mit der man die Zeit beim Entfernen des Defektes automatisch messen kann.
 
 ### Time Records manuell hinzufügen
 * Man kann neben der automatischen Aufzeichnung der Zeit auch manuell Zeiteinträge zu einem Projekt hinzufügen.
@@ -61,3 +61,4 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 ### Daten exportieren
 * Die aufgezeichneten Daten zu einem Projekt werden zur Laufzeit in einer Datenbank zwischengespeichert.
 * Um die Daten in die psp.csv Datei, gezeigt in Abbildung 1.1, zu exportieren, muss man diese manuell exportieren. Dies kann man über die Toolbar eines PSP-Editors tun. Die Abbildung 1.12 zeigt den dafür vorgesehenen Button.
+
