@@ -15,9 +15,9 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 * Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in <a href="#fig1">Abbildung 1.1</a> gezeigt wird.
 
 <figure>
-<img id="fig1" src="https://github.com/stummk/psp-eclipse/blob/master/doc/img/pspCsv.PNG" />
+<img src="https://github.com/stummk/psp-eclipse/blob/master/doc/img/pspCsv.PNG" />
 <br>
-<figcaption>Abbildung 1.1: Die PSP-Datei in einem Projekt.</figcaption>
+<figcaption  id="fig1" >Abbildung 1.1: Die PSP-Datei in einem Projekt.</figcaption>
 </figure>
 <br>
 
