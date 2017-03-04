@@ -1,15 +1,15 @@
 Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzung des entwickelten Plugins wichtig sind.
 
 ## Inhaltsverzeichnis
-1. [Projekt zum Aufzeichnen von PSP-Daten nutzen](projekt-zum-aufzeichnen-von-psp-daten-nutzen)
-2. [Editor](editor)
-3. [Ressource Summary](ressource-summary)
-4. [Task Overview](task-overview)
-5. [Tasks](tasks)
-6. [Defekte](defekte)
-7. [Time Records manuell hinzufügen](time-records-manuell-hinzufügen)
-8. [Diagramme](diagramme)
-9. [Daten exportieren](daten-exportieren) 
+1. [Projekt zum Aufzeichnen von PSP-Daten nutzen](#projekt-zum-aufzeichnen-von-psp-daten-nutzen)
+2. [Editor](#editor)
+3. [Ressource Summary](#ressource-summary)
+4. [Task Overview](#task-overview)
+5. [Tasks](#tasks)
+6. [Defekte](#defekte)
+7. [Time Records manuell hinzufügen](#time-records-manuell-hinzufügen)
+8. [Diagramme](#diagramme)
+9. [Daten exportieren](#daten-exportieren) 
 
 ### Projekt zum Aufzeichnen von PSP-Daten nutzen
 * Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in Abbildung 1.1 gezeigt wird.
