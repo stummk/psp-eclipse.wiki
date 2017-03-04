@@ -81,7 +81,7 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 ### Diagramme
 * Man kann sich verschiedene Diagramme zu dem Verlauf eines Projektes anzeigen lassen. Dies kann über das dazugehörige Menü in der Toolbar eines PSP-Editors machen. Die Abbildung 1.11 zeigt das Menü.
 
-![Abbildung 1.11: Menü zum Anzeigen der Diagramme.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/Diagramme.PNG)
+![Abbildung 1.11: Menü zum Anzeigen der Diagramme.](psp-eclipse/doc/img/Diagramme.PNG)
 
 ### Daten exportieren
 * Die aufgezeichneten Daten zu einem Projekt werden zur Laufzeit in einer Datenbank zwischengespeichert.
