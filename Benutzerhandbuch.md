@@ -14,14 +14,14 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 ### Projekt zum Aufzeichnen von PSP-Daten nutzen
 * Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in <a href="#fig1">Abbildung 1.1</a> gezeigt wird.
 
-<div id="fig1">
+<p id="fig1">
 <figure>
 <img src="https://github.com/stummk/psp-eclipse/blob/master/doc/img/pspCsv.PNG" />
 <br>
 <figcaption >Abbildung 1.1: Die PSP-Datei in einem Projekt.</figcaption>
 </figure>
 <br>
-</div>
+</p>
 
 * Einem Projekt kann eine psp.csv Datei über den Menüpunkt _New_ -> _PSP_ oder über den Kontextmenüpunkt _Configure_ eines Projektes hinzugefügt werden.
 * Beim Hinzufügen einer Datei kann man neben dem Projekt, zu dem die psp.csv Datei hinzugefügt wird, noch andere Projekte auswählen. Deren Werte fließen in die Berechnung der To-Date Werte ein. Die <a href="#fig2">Abbildung 1.2</a> zeigt das Dialogfenster zum Hinzufügen einer psp.csv Datei zu einem Projekt.
