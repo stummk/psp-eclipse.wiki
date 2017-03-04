@@ -14,12 +14,12 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 ### Projekt zum Aufzeichnen von PSP-Daten nutzen
 * Um Daten für den persönlichen Softwareprozess erfassen zu können, muss ein Projekt eine psp.csv Datei besitzen, wie in Abbildung 1.1 gezeigt wird.
 
-![Abbildung 1.1: Die PSP-Datei in einem Projekt.](https://github.com/stummk/psp-eclipse/doc/img/pspCsv.PNG)
+![Abbildung 1.1: Die PSP-Datei in einem Projekt.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/pspCsv.PNG)
 
 * Einem Projekt kann eine psp.csv Datei über den Menüpunkt _New_ -> _PSP_ oder über den Kontextmenüpunkt _Configure_ eines Projektes hinzugefügt werden.
 * Beim Hinzufügen einer Datei kann man neben dem Projekt, zu dem die psp.csv Datei hinzugefügt wird, noch andere Projekte auswählen. Deren Werte fließen in die Berechnung der To-Date Werte ein. Die Abbildung 1.2 zeigt das Dialogfenster zum Hinzufügen einer psp.csv Datei zu einem Projekt.
 
-![Abbildung 1.2: Dialogfenster zum Hinzufügen einer PSP-Datei zu einem Projekt.](https://github.com/stummk/psp-eclipse/doc/img/projektZumAusfzeichnen.PNG)
+![Abbildung 1.2: Dialogfenster zum Hinzufügen einer PSP-Datei zu einem Projekt.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/projektZumAusfzeichnen.PNG)
 
 ### Editor
 * Der PSP-Editor eines Projektes kann über einen Doppelklick auf die psp.csv Datei geöffnet werden
@@ -27,14 +27,14 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 * Abbildung 1.3 zeigt einen Ausschnitt aus dem PSP-Editor.
 * Einträge in Tabellen in einem Editor können über das Kontextmenü oder den dazugehörigen Button hinzugefügt und gelöscht werden. Bearbeiten kann man Einträge über das Kontextmenü oder über einen Doppelklick.
 
-![Abbildung 1.3: Der PSP-Editor.](https://github.com/stummk/psp-eclipse/doc/img/editor.PNG)
+![Abbildung 1.3: Der PSP-Editor.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/editor.PNG)
 
 ### Ressource Summary
 * Die Ressource Summary, gezeigt in Abbildung 1.4, zeigt Informationen zu einer im Package-Explorer ausgewählten Ressource.
 * Hier werden die Anzahl der eingefügten und entfernten Defekte pro Phase, sowie die Anzahl der geschriebenen Codezeilen zu einer ausgewählten Ressource angezeigt.
 * Um zum Beispiel die Daten zu einer Klasse in einem Java-Projekt anzuzeigen kann man diese in dem Package-Explorer auswählen und die Daten zu der Klasse werden in der Ressource Summary angezeigt.
 
-![Abbildung 1.4: Die Ressource Summary.](https://github.com/stummk/psp-eclipse/doc/img/ressourceSummary.PNG)
+![Abbildung 1.4: Die Ressource Summary.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/ressourceSummary.PNG)
 
 ### Task Overview
 * In der Task Overview, gezeigt in Abbildung 1.5, können Tasks verwaltet werden. Die Task Overview bietet eine Übersicht über alle Aufgaben in einem Projekt.
@@ -42,7 +42,7 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
 * Es werden immer die Tasks zu einem Projekt hier angezeigt. Will man die Tasks zu einem anderen Projekt anzeigen, muss man dieses in dem Package-Explorer auswählen.
 * Man kann die Tasks filtern. Es lassen sich abgeschlossene Tasks ausblenden, nur bestimmte Phasen oder auch nur bestimmte Spalten anzeigen.
 
-![Abbildung 1.5: Übersicht über alle Tasks.](https://github.com/stummk/psp-eclipse/doc/img/tasks.PNG)
+![Abbildung 1.5: Übersicht über alle Tasks.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/tasks.PNG)
 
 ### Tasks
 * Tasks können über drei Arten hinzugefügt werden:
@@ -51,22 +51,22 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
   3. Über die Task Overview, gezeigt in Abbildung 1.5. Hier können Tasks über den Button oder über das Kontextmenü hinzugefügt oder gelöscht werden. Bearbeitet können die Tasks über das Kontextmenü oder über einen Doppelklick auf die entsprechende Task in der Task Overview.
 * Bei Hinzufügen muss ein Name, eine Phase und das geschätzte Enddatum für eine Task angegeben werden. Außerdem können hier optional Schätzungen zu den geschriebenen Zeilen Code, den eingefügten und entfernten Defekten beim Ausführen dieser Task angegeben werden. Das Dialogfenster ist in Abbildung 1.6 abgebildet.
 
-![Abbildung 1.6: Dialog zum Hinzufügen einer Task.](https://github.com/stummk/psp-eclipse/doc/img/addTask.PNG)
+![Abbildung 1.6: Dialog zum Hinzufügen einer Task.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/addTask.PNG)
 
 * Um eine automatische Zeitaufzeichnung zu einer Task zu starten, kann man dies über das Kontextmenü einer Task, zu sehen in Abbildung 1.5, oder über die Toolbar (grünes Wiedergabesymbol) der Task Overview machen. Eine gerade ausgeführte Task wird in der Task Overview, wie in Abbildung 1.7 gezeigt, dargestellt. Die Zeitaufzeichnung pausieren, stoppen oder eine Task als abgeschlossen markieren kann man ebenfalls über das Kontextmenü oder über die Toolbar der Task Overview.
 
-![Abbildung 1.7: Anzeige einer laufenden Task.](https://github.com/stummk/psp-eclipse/doc/img/runningTask.PNG)
+![Abbildung 1.7: Anzeige einer laufenden Task.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/runningTask.PNG)
 
 ### Defekte
 * Defekte können zu einem Projekt, zu einem Paket bzw. Ordner in einem Projekt oder zu einer Datei z.B. einer Klasse in einem Java-Projekt hinzugefügt werden. Dazu kann man eine Ressource, zu der man ein Defekt hinzufügen will, in dem Package-Explorer auswählen und über den Kontextmenüpunkt PSP hinzufügen, wie in Abbildung 1.8 gezeigt.
 
-![Abbildung 1.8: Kontextmenü zum manuellen Hinzufügen der PSP-Daten.](https://github.com/stummk/psp-eclipse/doc/img/contextmenu.PNG)
+![Abbildung 1.8: Kontextmenü zum manuellen Hinzufügen der PSP-Daten.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/contextmenu.PNG)
 
 * Die Anzahl der Defekte zu einer Ressource können in der Resource Summary angezeigt werden. Die Defekte kann man in der Defect Record Log in dem PSP-Editor anzeigen. Dabei werden nur die Defekte zu einer ausgewählten Ressource angezeigt.
 * Abbildung 1.9 zeigt das Dialogfenster zum Hinzufügen eines Defektes. Es kann hier ein Defekttyp, eine Phase wann der Defekt hinzugefügt wurde auswählen. Wurde der Defekt bereits entfernt kann eine Phase,wann der Defekt entfernt wurde auswählen.Wählt man hier keine Phase aus gilt der Defekt als noch nicht entfernt.
 * Zu einem Defekt, wie Abbildung 1.9 zeigt, kann man manuell eine Zeit angeben, die man zum Entfernen des Defektes gebraucht hat (Checkbox Fix Manual). Wird keine Zeit angegeben, wird eine Task für den Defekt angelegt, mit der man die Zeit beim Entfernen des Defektes automatisch messen kann.
 
-![Abbildung 1.9: Dialog zum Hinzufügen eines Defektes.](https://github.com/stummk/psp-eclipse/doc/img/addDefect.PNG)
+![Abbildung 1.9: Dialog zum Hinzufügen eines Defektes.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/addDefect.PNG)
 
 ### Time Records manuell hinzufügen
 * Man kann neben der automatischen Aufzeichnung der Zeit auch manuell Zeiteinträge zu einem Projekt hinzufügen.
@@ -76,15 +76,15 @@ Das vorliegende Benutzerhandbuch beschreibt einige Aspekte, die für die Benutzu
   3. Direkt zu einer Task, wie in Abbildung 1.5 zu sehen ist.
 * Zu einem Zeiteintrag kann man das Start- und Enddatum, die Start- und Endzeit, sowie die Unterbrechungszeit in Minuten und ein Kommentar hinzufügen. Die Abbildung 1.10 zeigt das Dialogfenster, mit dem ein manueller Zeiteintrag hinzugefügt wird.
 
-![Abbildung 1.10: Dialog zum manuellen Hinzufügen eines Time Records.](https://github.com/stummk/psp-eclipse/doc/img/addTimeRecord.PNG)
+![Abbildung 1.10: Dialog zum manuellen Hinzufügen eines Time Records.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/addTimeRecord.PNG)
 
 ### Diagramme
 * Man kann sich verschiedene Diagramme zu dem Verlauf eines Projektes anzeigen lassen. Dies kann über das dazugehörige Menü in der Toolbar eines PSP-Editors machen. Die Abbildung 1.11 zeigt das Menü.
 
-![Abbildung 1.11: Menü zum Anzeigen der Diagramme.](https://github.com/stummk/psp-eclipse/doc/img/Diagramme.PNG)
+![Abbildung 1.11: Menü zum Anzeigen der Diagramme.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/Diagramme.PNG)
 
 ### Daten exportieren
 * Die aufgezeichneten Daten zu einem Projekt werden zur Laufzeit in einer Datenbank zwischengespeichert.
 * Um die Daten in die psp.csv Datei, gezeigt in Abbildung 1.1, zu exportieren, muss man diese manuell exportieren. Dies kann man über die Toolbar eines PSP-Editors tun. Die Abbildung 1.12 zeigt den dafür vorgesehenen Button.
 
-![Abbildung 1.12: Button zum Exportieren der Daten.](https://github.com/stummk/psp-eclipse/doc/img/exportData.PNG)
+![Abbildung 1.12: Button zum Exportieren der Daten.](https://github.com/stummk/psp-eclipse/tree/master/doc/img/exportData.PNG)
